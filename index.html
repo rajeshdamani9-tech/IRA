@@ -13,36 +13,33 @@
   </header>
 
   <main>
-    <section id="home" class="screen">
+    <section data-view="home">
       <h2>Workspaces</h2>
-      <div class="list">
-        <button data-workspace="Katha Jyoti Bhakti">Katha Jyoti Bhakti</button>
-        <button data-workspace="KDP books and novels">KDP books and novels</button>
-        <button data-workspace="Children's colouring books">Children's colouring books</button>
-        <button data-workspace="Ram Naam devotional projects">Ram Naam devotional projects</button>
-        <button data-workspace="Future business">Future business</button>
-<button data-workspace="Payhip store">Payhip store</button>
-      </div>
+      <a class="card" data-category="katha-jyoti-bhakti" href="#category/katha-jyoti-bhakti">Katha Jyoti Bhakti</a>
+      <a class="card" data-category="kdp-books-and-novels" href="#category/kdp-books-and-novels">KDP books and novels</a>
+      <a class="card" data-category="childrens-colouring-books" href="#category/childrens-colouring-books">Children's colouring books</a>
+      <a class="card" data-category="ram-naam-devotional-projects" href="#category/ram-naam-devotional-projects">Ram Naam devotional projects</a>
+      <a class="card" data-category="future-business" href="#category/future-business">Future business</a>
+      <a class="card" data-category="payhip-store" href="#category/payhip-store">Payhip store</a>
     </section>
 
-    <section id="workspace" class="screen" hidden>
-      <button id="back">Back</button>
-      <h2 id="workspace-name"></h2>
+    <section data-view="category" hidden>
+      <a class="card" href="#home">Back</a>
+      <h2 id="category-name"></h2>
       <p>Nothing here yet. Chat, tasks and files will be added in later stages.</p>
     </section>
 
-    <section id="settings" class="screen" hidden>
+    <section data-view="settings" hidden>
       <h2>Settings</h2>
-      <p>Settings and backup will be added in a later stage.</p>
     </section>
   </main>
 
   <nav class="bottom">
-    <button data-screen="home">Home</button>
-    <button data-screen="settings">Settings</button>
+    <a class="card" data-nav="home" href="#home">Home</a>
+    <a class="card" data-nav="settings" href="#settings">Settings</a>
   </nav>
 
+  <script src="db.js"></script>
   <script src="app.js"></script>
-
 </body>
-</html>
+      </html>
