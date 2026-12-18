@@ -1,3 +1,4 @@
+
 (function () {
   function start() {
     var screen = document.createElement("div");
@@ -106,8 +107,8 @@
 
     document.addEventListener("click", function (e) {
       var btn = e.target.closest("button, a");
-            if (btn.dataset.action || btn.hasAttribute("download")) return;
-      if (btn.dataset.action) return;
+      if (!btn) return;
+      if (btn.dataset.action || btn.hasAttribute("download")) return;
       e.preventDefault();
       var name = btn.textContent.trim();
       if (btn.id === "ira-back" || name === "Home") {
