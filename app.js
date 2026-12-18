@@ -106,7 +106,7 @@
 
     document.addEventListener("click", function (e) {
       var btn = e.target.closest("button, a");
-      if (!btn) return;
+            if (btn.dataset.action || btn.hasAttribute("download")) return;
       if (btn.dataset.action) return;
       e.preventDefault();
       var name = btn.textContent.trim();
